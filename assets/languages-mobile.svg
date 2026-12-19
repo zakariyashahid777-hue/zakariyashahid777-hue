@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="430" viewBox="0 0 680 430" role="img" aria-labelledby="title desc">
+<title id="title">Language share by bytes and repository count</title>
+<desc id="desc">6,314,268 bytes in 11 public project repositories. Jupyter Notebook: 6,196,791 bytes (98.14%), 5 repos. Python: 87,473 bytes (1.39%), 6 repos. CSS: 13,814 bytes (0.22%), 1 repo. JavaScript: 9,654 bytes (0.15%), 1 repo. HTML: 6,536 bytes (0.10%), 1 repo.</desc>
+<rect width="680" height="430" rx="15" fill="#0b1320"/>
+<text x="26" y="46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#edf4ff" text-anchor="start" font-weight="600">Most used languages</text>
+<text x="651" y="44" font-family="Consolas, Liberation Mono, monospace" font-size="22" fill="#a8bcd2" text-anchor="end" font-weight="500">19 Dec 2026</text>
+<text x="26" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#a8bcd2" text-anchor="start" font-weight="500">6.31 MB across 11 public repos with code</text>
+<path d="M26 102H654" stroke="#23334a"/>
+<text x="26" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#a8bcd2" text-anchor="start" font-weight="500">Language</text>
+<text x="394" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#a8bcd2" text-anchor="end" font-weight="500">Byte share</text>
+<text x="650" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#a8bcd2" text-anchor="end" font-weight="500">Repositories</text>
+<circle cx="34" cy="177" r="7" fill="#56c4fa"/>
+<text x="55" y="185" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#edf4ff" text-anchor="start" font-weight="500">Jupyter Notebook</text>
+<text x="395" y="185" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#edf4ff" text-anchor="end" font-weight="500">98.14%</text>
+<rect x="439" y="169" rx="6" width="154" height="13" fill="#233248"/>
+<rect x="439" y="169" rx="6" width="70.000" height="13" fill="#56c4fa"/>
+<text x="650" y="185" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#edf4ff" text-anchor="end" font-weight="500">5</text>
+<circle cx="34" cy="230" r="7" fill="#a998ff"/>
+<text x="55" y="238" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#edf4ff" text-anchor="start" font-weight="500">Python</text>
+<text x="395" y="238" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#edf4ff" text-anchor="end" font-weight="500">1.39%</text>
+<rect x="439" y="222" rx="6" width="154" height="13" fill="#233248"/>
+<rect x="439" y="222" rx="6" width="84.000" height="13" fill="#a998ff"/>
+<text x="650" y="238" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#edf4ff" text-anchor="end" font-weight="500">6</text>
+<circle cx="34" cy="283" r="7" fill="#ed8ed2"/>
+<text x="55" y="291" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#edf4ff" text-anchor="start" font-weight="500">CSS</text>
+<text x="395" y="291" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#edf4ff" text-anchor="end" font-weight="500">0.22%</text>
+<rect x="439" y="275" rx="6" width="154" height="13" fill="#233248"/>
+<rect x="439" y="275" rx="6" width="14.000" height="13" fill="#ed8ed2"/>
+<text x="650" y="291" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#edf4ff" text-anchor="end" font-weight="500">1</text>
+<circle cx="34" cy="336" r="7" fill="#f6d372"/>
+<text x="55" y="344" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#edf4ff" text-anchor="start" font-weight="500">JavaScript</text>
+<text x="395" y="344" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#edf4ff" text-anchor="end" font-weight="500">0.15%</text>
+<rect x="439" y="328" rx="6" width="154" height="13" fill="#233248"/>
+<rect x="439" y="328" rx="6" width="14.000" height="13" fill="#f6d372"/>
+<text x="650" y="344" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#edf4ff" text-anchor="end" font-weight="500">1</text>
+<circle cx="34" cy="389" r="7" fill="#ff9772"/>
+<text x="55" y="397" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#edf4ff" text-anchor="start" font-weight="500">HTML</text>
+<text x="395" y="397" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#edf4ff" text-anchor="end" font-weight="500">0.10%</text>
+<rect x="439" y="381" rx="6" width="154" height="13" fill="#233248"/>
+<rect x="439" y="381" rx="6" width="14.000" height="13" fill="#ff9772"/>
+<text x="650" y="397" font-family="Consolas, Liberation Mono, monospace" font-size="24" fill="#edf4ff" text-anchor="end" font-weight="500">1</text>
+</svg>

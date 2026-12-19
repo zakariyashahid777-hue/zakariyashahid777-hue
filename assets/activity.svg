@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="338" viewBox="0 0 1040 338" role="img" aria-labelledby="title desc">
+<title id="title">GitHub contributions by month</title>
+<desc id="desc">14 Dec 2025 – 19 Dec 2026. Contributions 233, Active days 47, Longest streak 7d, Best day 35</desc>
+<rect width="1040" height="338" rx="15" fill="#0b1320"/>
+<text x="30" y="45" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" fill="#edf4ff" text-anchor="start" font-weight="600">Contribution activity</text>
+<text x="1010" y="43" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#a8bcd2" text-anchor="end" font-weight="500">14 Dec 2025 – 19 Dec 2026</text>
+<path d="M30 65H1010" stroke="#23334a"/>
+<text x="40" y="117" font-family="Consolas, Liberation Mono, monospace" font-size="38" fill="#6aeada" text-anchor="start" font-weight="600">233</text>
+<text x="40" y="148" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#a8bcd2" text-anchor="start" font-weight="500">Contributions</text>
+<text x="291" y="117" font-family="Consolas, Liberation Mono, monospace" font-size="38" fill="#edf4ff" text-anchor="start" font-weight="600">47</text>
+<text x="291" y="148" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#a8bcd2" text-anchor="start" font-weight="500">Active days</text>
+<path d="M263 90v60" stroke="#26374a"/>
+<text x="542" y="117" font-family="Consolas, Liberation Mono, monospace" font-size="38" fill="#edf4ff" text-anchor="start" font-weight="600">7d</text>
+<text x="542" y="148" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#a8bcd2" text-anchor="start" font-weight="500">Longest streak</text>
+<path d="M514 90v60" stroke="#26374a"/>
+<text x="793" y="117" font-family="Consolas, Liberation Mono, monospace" font-size="38" fill="#edf4ff" text-anchor="start" font-weight="600">35</text>
+<text x="793" y="148" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#a8bcd2" text-anchor="start" font-weight="500">Best day</text>
+<path d="M765 90v60" stroke="#26374a"/>
+<rect x="40.02" y="283.0" width="44.26" height="2" rx="3" fill="#30435d"/>
+<text x="62.15" y="272.0" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#90a4bc" text-anchor="middle" font-weight="500">0</text>
+<text x="62.15" y="313" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#a8bcd2" text-anchor="middle" font-weight="500">Dec</text>
+<rect x="116.33" y="283.0" width="44.26" height="2" rx="3" fill="#30435d"/>
+<text x="138.46" y="272.0" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#90a4bc" text-anchor="middle" font-weight="500">0</text>
+<text x="138.46" y="313" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#a8bcd2" text-anchor="middle" font-weight="500">Jan</text>
+<rect x="192.64" y="282.04" width="44.26" height="0.96" rx="3" fill="#61bafb"/>
+<text x="214.77" y="271.04" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#edf4ff" text-anchor="middle" font-weight="500">1</text>
+<text x="214.77" y="313" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#a8bcd2" text-anchor="middle" font-weight="500">Feb</text>
+<rect x="268.95" y="279.18" width="44.26" height="3.82" rx="3" fill="#61bafb"/>
+<text x="291.08" y="268.18" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#edf4ff" text-anchor="middle" font-weight="500">4</text>
+<text x="291.08" y="313" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#a8bcd2" text-anchor="middle" font-weight="500">Mar</text>
+<rect x="345.25" y="275.36" width="44.26" height="7.64" rx="3" fill="#61bafb"/>
+<text x="367.38" y="264.36" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#edf4ff" text-anchor="middle" font-weight="500">8</text>
+<text x="367.38" y="313" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#a8bcd2" text-anchor="middle" font-weight="500">Apr</text>
+<rect x="421.56" y="283.0" width="44.26" height="2" rx="3" fill="#30435d"/>
+<text x="443.69" y="272.0" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#90a4bc" text-anchor="middle" font-weight="500">0</text>
+<text x="443.69" y="313" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#a8bcd2" text-anchor="middle" font-weight="500">May</text>
+<rect x="497.87" y="255.29" width="44.26" height="27.71" rx="3" fill="#61bafb"/>
+<text x="520.0" y="244.29" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#edf4ff" text-anchor="middle" font-weight="500">29</text>
+<text x="520.0" y="313" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#a8bcd2" text-anchor="middle" font-weight="500">Jun</text>
+<rect x="574.18" y="197.0" width="44.26" height="86.0" rx="3" fill="#6aeada"/>
+<text x="596.31" y="186.0" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#edf4ff" text-anchor="middle" font-weight="500">90</text>
+<text x="596.31" y="313" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#a8bcd2" text-anchor="middle" font-weight="500">Jul</text>
+<rect x="650.49" y="255.29" width="44.26" height="27.71" rx="3" fill="#61bafb"/>
+<text x="672.62" y="244.29" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#edf4ff" text-anchor="middle" font-weight="500">29</text>
+<text x="672.62" y="313" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#a8bcd2" text-anchor="middle" font-weight="500">Aug</text>
+<rect x="726.79" y="261.98" width="44.26" height="21.02" rx="3" fill="#61bafb"/>
+<text x="748.92" y="250.98" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#edf4ff" text-anchor="middle" font-weight="500">22</text>
+<text x="748.92" y="313" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#a8bcd2" text-anchor="middle" font-weight="500">Sep</text>
+<rect x="803.10" y="255.29" width="44.26" height="27.71" rx="3" fill="#61bafb"/>
+<text x="825.23" y="244.29" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#edf4ff" text-anchor="middle" font-weight="500">29</text>
+<text x="825.23" y="313" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#a8bcd2" text-anchor="middle" font-weight="500">Oct</text>
+<rect x="879.41" y="264.84" width="44.26" height="18.16" rx="3" fill="#61bafb"/>
+<text x="901.54" y="253.84" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#edf4ff" text-anchor="middle" font-weight="500">19</text>
+<text x="901.54" y="313" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#a8bcd2" text-anchor="middle" font-weight="500">Nov</text>
+<rect x="955.72" y="281.09" width="44.26" height="1.91" rx="3" fill="#61bafb"/>
+<text x="977.85" y="270.09" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#edf4ff" text-anchor="middle" font-weight="500">2</text>
+<text x="977.85" y="313" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#a8bcd2" text-anchor="middle" font-weight="500">Dec</text>
+</svg>
